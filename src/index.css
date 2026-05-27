@@ -5,9 +5,33 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f2f5;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+.movie-detail .info iframe {
+  width: 100%;
+  height: 315px; /* Standard YouTube embed height */
+  margin-top: 1.5rem;   
+}
+
+.movie-detail .info {
+  flex: 1;
+  padding: 1rem;
+
+}
+
+.movie-detail .poster {
+  flex: 0 0 300px; /* Fixed width for the poster */ 
+  margin-right: 2rem;
+
+}
+
+.movie-detail {
+  display: flex;
+  align-items: flex-start; /* Align items to the top */ 
 }
